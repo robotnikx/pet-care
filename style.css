@@ -1,0 +1,128 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0f5; /* Light background */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    background-color: #4CAF50; /* A friendly green */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.pet-container {
+    background-color: #ffffff;
+    border: 5px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 500px; /* Max width for the whole pet box */
+}
+
+/* Pet Display Area */
+.pet-display {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    background-color: #e0f7fa; /* Light blue screen background */
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#petImage {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes the friend's photo look like a profile icon */
+    object-fit: cover; /* Ensures image covers the circle without distortion */
+    border: 4px dashed #ff9800; /* Fun border */
+    transition: transform 0.3s ease-in-out, filter 0.5s;
+}
+
+/* State changes for the pet */
+.sleeping {
+    filter: grayscale(100%) brightness(50%);
+    transform: rotate(5deg);
+}
+.awake {
+    filter: none;
+    transform: none;
+}
+
+
+/* Status Panel */
+.status-panel {
+    width: 100%;
+    padding: 10px;
+    background-color: #fffde7; /* Creamy background */
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.status-panel p {
+    margin: 5px 0;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Status Bars */
+.bar-bg {
+    background-color: #ddd;
+    border-radius: 5px;
+    height: 15px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+.status-bar {
+    height: 100%;
+    transition: width 0.5s ease-out;
+}
+.hunger-bar { background-color: #f44336; } /* Red for hunger */
+.clean-bar { background-color: #2196F3; } /* Blue for clean */
+.energy-bar { background-color: #FFEB3B; } /* Yellow for energy */
+
+
+/* Action Panel and Setup Panel */
+.action-panel, .setup-panel {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+button {
+    background-color: #00bcd4; /* Cyan */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+button:hover {
+    background-color: #0097a7;
+}
+
+input[type="text"], input[type="file"] {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: calc(100% - 22px);
+    box-sizing: border-box;
+}
+
+#saveBtn {
+    background-color: #ff5722; /* Orange */
+}
